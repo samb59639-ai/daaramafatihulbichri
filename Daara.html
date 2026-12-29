@@ -95,7 +95,7 @@
   background:linear-gradient(90deg,transparent,rgba(240,210,122,.38),transparent);
   transform:translateX(-120%) skewX(-20deg);
 }
-.dj-card:hover .dj-sheen::before{animation:sheen 1s var(--ease)}
+.dj-card:hover .dj-sheen::before{animation:none}
 .dj-tag{
   position:absolute;left:14px;bottom:14px;z-index:4;padding:.25rem .8rem;
   color:#1d2c22;font-size:.82rem;font-weight:800;background:var(--gold2);border-radius:999px;
@@ -898,25 +898,7 @@
   }
 
   all('.dj-card').forEach(Slider);
-
-  /* ---------- Inclinaison 3D au survol ---------- */
-  if (!FINE || REDUCE) return;
-  all('.dj-card').forEach(function (card) {
-    var inner = card.querySelector('.dj-inner');
-    card.addEventListener('pointermove', function (e) {
-      var r = card.getBoundingClientRect();
-      var x = (e.clientX - r.left) / r.width - 0.5;
-      var y = (e.clientY - r.top) / r.height - 0.5;
-      inner.style.setProperty('--ry', (x * 6).toFixed(2) + 'deg');
-      inner.style.setProperty('--rx', (-y * 6).toFixed(2) + 'deg');
-    });
-    card.addEventListener('pointerleave', function () {
-      inner.style.setProperty('--rx', '0deg');
-      inner.style.setProperty('--ry', '0deg');
-    });
-  });
 })();
 </script>
-<script src="chatbot (3).js"></script>
 </body>
 </html>

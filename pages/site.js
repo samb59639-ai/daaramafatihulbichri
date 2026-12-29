@@ -452,132 +452,10 @@
     }
 
     /* ==========================================================
-       ANIMATIONS : curseur, projecteur, aimant, inclinaison,
-       ondulation, défilement fluide, menu intelligent, particules
+       ANIMATIONS UTILES : défilement fluide, menu intelligent
        ========================================================== */
 
     var FINE = !!(window.matchMedia && window.matchMedia('(hover:hover) and (pointer:fine)').matches);
-
-    function mk(cls) {
-        var d = document.createElement('div');
-        d.className = cls;
-        d.setAttribute('aria-hidden', 'true');
-        document.body.appendChild(d);
-        return d;
-    }
-
-    /* ---------- A. Curseur personnalisé ---------- */
-    function initCursor() {
-        if (!FINE || REDUCE) return;
-        var dot = mk('dz-cur-dot'), ring = mk('dz-cur-ring');
-        var x = -100, y = -100, rx = -100, ry = -100, shown = false;
-
-        document.addEventListener('mousemove', function (e) {
-            x = e.clientX; y = e.clientY;
-            if (!shown) {
-                shown = true; rx = x; ry = y;
-                document.documentElement.classList.add('dz-cc');
-                dot.classList.add('on'); ring.classList.add('on');
-            }
-        }, { passive: true });
-        document.addEventListener('mouseover', function (e) {
-            var t = e.target.closest ? e.target : null;
-            if (!t) return;
-            ring.classList.toggle('hover', !!t.closest('a, button, summary, label, select, [role="button"], .montant'));
-            ring.classList.toggle('text', !!t.closest('input, textarea'));
-        });
-        document.addEventListener('mousedown', function () { ring.classList.add('down'); });
-        document.addEventListener('mouseup', function () { ring.classList.remove('down'); });
-        document.documentElement.addEventListener('mouseleave', function () {
-            dot.classList.remove('on'); ring.classList.remove('on'); shown = false;
-        });
-
-        (function loop() {
-            rx += (x - rx) * 0.18; ry += (y - ry) * 0.18;
-            dot.style.transform = 'translate3d(' + x + 'px,' + y + 'px,0) translate(-50%,-50%)';
-            ring.style.transform = 'translate3d(' + rx + 'px,' + ry + 'px,0) translate(-50%,-50%)';
-            requestAnimationFrame(loop);
-        })();
-    }
-
-    /* ---------- B. Projecteur lumineux qui suit la souris ---------- */
-    function initSpotlight() {
-        if (!FINE || REDUCE) return;
-        var s = mk('dz-spot');
-        var x = innerWidth / 2, y = innerHeight / 2, sx = x, sy = y;
-        document.addEventListener('mousemove', function (e) {
-            x = e.clientX; y = e.clientY; s.classList.add('on');
-        }, { passive: true });
-        document.documentElement.addEventListener('mouseleave', function () { s.classList.remove('on'); });
-        (function loop() {
-            sx += (x - sx) * 0.12; sy += (y - sy) * 0.12;
-            s.style.setProperty('--sx', sx.toFixed(1) + 'px');
-            s.style.setProperty('--sy', sy.toFixed(1) + 'px');
-            requestAnimationFrame(loop);
-        })();
-    }
-
-    /* ---------- C. Boutons magnétiques ---------- */
-    function initMagnetic() {
-        if (!FINE || REDUCE) return;
-        $all('.dz-btn, #haut-page, .dz-arrow-btn, .dz-social a, .dz-dots button, .dj-hero-links a').forEach(function (el) {
-            var cur = '0px 0px';
-            el.addEventListener('mousemove', function (e) {
-                var r = el.getBoundingClientRect();
-                var dx = (e.clientX - (r.left + r.width / 2)) * 0.28;
-                var dy = (e.clientY - (r.top + r.height / 2)) * 0.28;
-                cur = dx.toFixed(1) + 'px ' + dy.toFixed(1) + 'px';
-                el.style.translate = cur;
-            });
-            el.addEventListener('mouseleave', function () {
-                if (el.animate) {
-                    el.animate([{ translate: cur }, { translate: '0px 0px' }],
-                        { duration: 450, easing: 'cubic-bezier(0.22,0.8,0.2,1)' });
-                }
-                el.style.translate = '';
-                cur = '0px 0px';
-            });
-        });
-    }
-
-    /* ---------- D. Cartes inclinables (effet 3D + reflet) ---------- */
-    function initTilt() {
-        if (!FINE || REDUCE) return;
-        $all('.dz-card, .dz-box, .dz-wave, .dj-fcard, .dz-module').forEach(function (el) {
-            el.addEventListener('mousemove', function (e) {
-                if (el.classList.contains('reveal') && !el.classList.contains('visible')) return;
-                var r = el.getBoundingClientRect();
-                var px = (e.clientX - r.left) / r.width - 0.5;
-                var py = (e.clientY - r.top) / r.height - 0.5;
-                el.classList.add('is-tilting');
-                el.style.transform = 'perspective(900px) rotateX(' + (-py * 7).toFixed(2) + 'deg) rotateY(' +
-                    (px * 9).toFixed(2) + 'deg) translateY(-6px)';
-                el.style.setProperty('--gx', ((px + 0.5) * 100).toFixed(0) + '%');
-                el.style.setProperty('--gy', ((py + 0.5) * 100).toFixed(0) + '%');
-            });
-            el.addEventListener('mouseleave', function () {
-                el.classList.remove('is-tilting');
-                el.style.transform = '';
-            });
-        });
-    }
-
-    /* ---------- E. Ondulation au clic (retour visuel) ---------- */
-    function initRipple() {
-        if (REDUCE) return;
-        document.addEventListener('pointerdown', function (e) {
-            var b = e.target.closest && e.target.closest('.dz-btn');
-            if (!b) return;
-            var r = b.getBoundingClientRect();
-            var d = Math.max(r.width, r.height) * 2;
-            var s = document.createElement('span');
-            s.className = 'dz-ripple';
-            s.style.cssText = 'width:' + d + 'px;height:' + d + 'px;left:' + (e.clientX - r.left - d / 2) +
-                'px;top:' + (e.clientY - r.top - d / 2) + 'px';
-            b.appendChild(s);
-            setTimeout(function () { if (s.parentNode) s.parentNode.removeChild(s); }, 700);
-        });
-    }
 
     /* ---------- F. Défilement fluide vers les ancres ---------- */
     function initSmoothAnchors() {
@@ -659,50 +537,6 @@
         });
     }
 
-    /* ---------- I. Particules dorées dans les bandeaux ---------- */
-    function initParticles() {
-        if (REDUCE) return;
-        var host = $('.dz-hero') || $('.dz-page-hero');
-        if (!host) return;
-        var cv = document.createElement('canvas');
-        cv.className = 'dz-particles';
-        cv.setAttribute('aria-hidden', 'true');
-        host.insertBefore(cv, host.firstChild);
-        var ctx = cv.getContext('2d'), W = 0, H = 0, dots = [], visible = true;
-
-        function size() {
-            W = cv.width = host.offsetWidth;
-            H = cv.height = host.offsetHeight;
-            var n = Math.max(18, Math.min(46, Math.round(W / 36)));
-            while (dots.length < n) dots.push(spawn(true));
-            dots.length = n;
-        }
-        function spawn(any) {
-            return { x: Math.random() * (W || 800), y: any ? Math.random() * (H || 500) : (H || 500) + 10,
-                r: 0.8 + Math.random() * 2.2, v: 0.15 + Math.random() * 0.45, a: 0.25 + Math.random() * 0.5,
-                s: Math.random() * 6.28 };
-        }
-        if ('IntersectionObserver' in window) {
-            new IntersectionObserver(function (en) { visible = en[0].isIntersecting; }).observe(host);
-        }
-        size();
-        window.addEventListener('resize', size);
-        (function frame() {
-            if (visible && !document.hidden) {
-                ctx.clearRect(0, 0, W, H);
-                dots.forEach(function (d, i) {
-                    d.y -= d.v; d.s += 0.015; d.x += Math.sin(d.s) * 0.25;
-                    if (d.y < -10) dots[i] = spawn(false);
-                    ctx.beginPath();
-                    ctx.fillStyle = 'rgba(240,210,122,' + d.a + ')';
-                    ctx.arc(d.x, d.y, d.r, 0, 6.2832);
-                    ctx.fill();
-                });
-            }
-            requestAnimationFrame(frame);
-        })();
-    }
-
     /* ---------- Démarrage ---------- */
 
     function start() {
@@ -718,12 +552,6 @@
         initWave();
         initStickyNav();
         initSmoothAnchors();
-        initMagnetic();
-        initTilt();
-        initRipple();
-        initCursor();
-        initSpotlight();
-        initParticles();
     }
 
 
