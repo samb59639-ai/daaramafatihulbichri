@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Espace Idhji - Alphabet Arabe</title>
+<meta name="description" content="Espace Idhji — Daara Mafatikhoul Bishri">
+<meta name="theme-color" content="#0d4935">
+<link rel="icon" href="../images/logo bichri.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Nunito+Sans:wght@400;600;700;800&family=Amiri+Quran&family=Scheherazade+New:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css?v=3">
+<script>document.documentElement.classList.add('js');setTimeout(function(){if(!window.dzReady)document.documentElement.classList.remove('js')},3500);</script>
+
+<style id="dz-modern-design">
+/* Refonte visuelle — palette d'origine conservée : vert profond et doré */
+:root {
+  --dz-deep-green: #0d4935;
+  --dz-green-dark: #083a2a;
+  --dz-green-soft: #eaf3ee;
+  --dz-gold-fallback: #c5a15a;
+  --dz-ink: #20352c;
+  --dz-muted: #66766e;
+  --dz-paper: #fbfcfa;
+  --dz-card: #ffffff;
+  --dz-line: rgba(13,73,53,.12);
+  --dz-shadow: 0 16px 42px rgba(12,48,34,.09);
+}
+html { scroll-behavior: smooth; }
+body {
+  background: var(--dz-paper);
+  color: var(--dz-ink);
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+}
+::selection { background: rgba(13,73,53,.16); color: var(--dz-deep-green); }
+.dz-container { width: min(1160px, calc(100% - 40px)); margin-inline: auto; }
+
+/* Navigation */
+.dz-header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: rgba(255,255,255,.96);
+  border-bottom: 1px solid var(--dz-line);
+  box-shadow: 0 5px 24px rgba(12,48,34,.045);
+  backdrop-filter: blur(14px);
+}
+.dz-nav { min-height: 82px; gap: 24px; }
+.dz-brand { gap: 12px; text-decoration: none; }
+.dz-logo {
+  width: 54px;
+  height: 54px;
+  object-fit: contain;
+  border-radius: 50%;
+  background: #fff;
+  padding: 3px;
+  box-shadow: 0 3px 14px rgba(13,73,53,.12);
+}
+.dz-brand span {
+  color: var(--dz-deep-green);
+  font-weight: 800;
+  letter-spacing: -.025em;
+  line-height: 1.18;
+}
+.dz-menu a, .dz-dd-btn {
+  transition: color .2s ease, background .2s ease, transform .2s ease;
+}
+.dz-menu a:not(.dz-btn):hover, .dz-dd-btn:hover { color: var(--dz-deep-green); }
+.dz-menu a[aria-current="page"] { color: var(--dz-deep-green); font-weight: 800; }
+.dz-btn {
+  border-radius: 999px;
+  font-weight: 800;
+  transition: transform .2s ease, box-shadow .2s ease, filter .2s ease;
+}
+.dz-btn:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(13,73,53,.15); }
+
+/* En-têtes de page */
+.dz-page-hero {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  padding: clamp(54px, 7vw, 88px) 0;
+  color: #fff;
+  background:
+    radial-gradient(circle at 85% 15%, rgba(255,255,255,.13), transparent 27%),
+    radial-gradient(circle at 8% 100%, rgba(197,161,90,.15), transparent 30%),
+    linear-gradient(130deg, #083a2a 0%, #0d4935 58%, #176247 100%);
+}
+.dz-page-hero::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  width: 330px;
+  height: 330px;
+  right: -100px;
+  bottom: -220px;
+  border: 1px solid rgba(255,255,255,.16);
+  border-radius: 50%;
+  box-shadow: 0 0 0 35px rgba(255,255,255,.025), 0 0 0 70px rgba(255,255,255,.02);
+}
+.dz-page-hero h1, .dz-page-hero h2 {
+  color: #fff;
+  margin: 12px 0;
+  letter-spacing: -.035em;
+  line-height: 1.12;
+}
+.dz-page-hero h1 { font-size: clamp(2.1rem, 5vw, 3.65rem); }
+.dz-page-hero p { max-width: 680px; color: rgba(255,255,255,.84); font-size: 1.08rem; }
+.dz-ar-title {
+  font-size: clamp(2.8rem, 7vw, 5rem) !important;
+  line-height: 1.35 !important;
+  color: #fff;
+}
+.dz-hero-sub { font-size: clamp(1.6rem, 3vw, 2.25rem); }
+.dz-crumbs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 9px;
+  color: rgba(255,255,255,.7);
+  font-size: .88rem;
+}
+.dz-crumbs a { color: rgba(255,255,255,.9); text-decoration: none; }
+.dz-crumbs a:hover { color: #fff; text-decoration: underline; }
+
+/* Contenu et cartes */
+.dz-page-body { padding: clamp(42px, 6vw, 76px) 0; }
+.dz-intro {
+  max-width: 850px;
+  margin: 0 auto 30px;
+  padding: 20px 24px;
+  background: var(--dz-green-soft);
+  border: 1px solid rgba(13,73,53,.09);
+  border-left: 4px solid var(--dz-deep-green);
+  border-radius: 14px;
+  color: #29483a;
+}
+.dz-letters {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 18px;
+  margin: 26px 0 42px;
+}
+.dz-letter {
+  min-width: 0;
+  padding: 24px 18px 20px;
+  text-align: center;
+  background: var(--dz-card);
+  border: 1px solid var(--dz-line);
+  border-radius: 18px;
+  box-shadow: 0 7px 24px rgba(12,48,34,.045);
+  transition: transform .22s ease, box-shadow .22s ease, border-color .22s ease;
+}
+.dz-letter:hover {
+  transform: translateY(-5px);
+  border-color: rgba(13,73,53,.28);
+  box-shadow: var(--dz-shadow);
+}
+.dz-letter .ar {
+  margin: 0 0 4px;
+  color: var(--dz-deep-green);
+  font-family: "Amiri Quran", "Scheherazade New", serif;
+  font-size: clamp(3rem, 5vw, 4.1rem);
+  line-height: 1.55;
+}
+.dz-letter .lb {
+  margin: 0 0 14px;
+  color: var(--dz-ink);
+  font-size: 1rem;
+  font-weight: 800;
+}
+.dz-audio {
+  display: block;
+  width: 100%;
+  max-width: 230px;
+  height: 38px;
+  margin: 0 auto;
+}
+.dz-subhead {
+  margin: 38px 0 18px;
+  padding: 20px 24px;
+  background: linear-gradient(110deg, var(--dz-green-soft), #fff);
+  border: 1px solid var(--dz-line);
+  border-radius: 16px;
+}
+.dz-subhead h2 {
+  margin: 0 0 6px;
+  color: var(--dz-deep-green);
+  font-size: clamp(1.35rem, 2.8vw, 1.8rem);
+}
+.dz-subhead p { margin: 0; color: var(--dz-muted); }
+.dz-minihead {
+  margin: 25px 0 12px;
+  color: var(--dz-deep-green);
+  font-size: 1.12rem;
+}
+
+/* Lecteur du Coran */
+.dz-coran { max-width: 1040px; }
+.commandes, .carte {
+  padding: clamp(22px, 3vw, 32px);
+  background: #fff;
+  border: 1px solid var(--dz-line);
+  border-radius: 20px;
+  box-shadow: 0 9px 30px rgba(12,48,34,.055);
+}
+.commandes {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0,1fr));
+  gap: 12px 18px;
+  align-items: end;
+}
+.commandes label { color: var(--dz-deep-green); font-size: .95rem; }
+.commandes select, .commandes input {
+  width: 100%;
+  min-height: 48px;
+  padding: 11px 14px;
+  color: var(--dz-ink);
+  background: #fff;
+  border: 1px solid rgba(13,73,53,.2);
+  border-radius: 11px;
+  font: inherit;
+}
+.commandes select:focus, .commandes input:focus {
+  outline: 3px solid rgba(13,73,53,.12);
+  border-color: var(--dz-deep-green);
+}
+#recherche, #effacer { grid-column: 1 / -1; }
+.carte { margin-top: 22px; }
+.carte h2, #titre { color: var(--dz-deep-green); }
+#lecteur { width: 100%; margin-top: 12px; }
+#message {
+  margin: 22px 0;
+  padding: 13px 17px;
+  color: var(--dz-deep-green);
+  background: var(--dz-green-soft);
+  border-radius: 12px;
+}
+#versets { display: grid; gap: 16px; }
+#versets .carte { margin: 0; }
+#versets .numero { color: var(--dz-muted); font-size: .88rem; font-weight: 800; }
+#versets .arabe {
+  color: var(--dz-deep-green);
+  font-family: "Amiri Quran", "Scheherazade New", serif;
+  font-size: clamp(1.8rem, 4vw, 2.5rem);
+  line-height: 2;
+  text-align: right;
+}
+#versets .traduction { color: #43574c; }
+
+/* Pied de page : même identité sur toutes les pages */
+.dz-footer {
+  margin-top: 30px;
+  color: rgba(255,255,255,.82);
+  background: linear-gradient(135deg, #082f23, #0d4935);
+}
+.dz-footer a { transition: color .2s ease, opacity .2s ease; }
+.dz-footer a:hover { color: #fff; opacity: 1; }
+.dz-footer-brand img {
+  width: 58px;
+  height: 58px;
+  object-fit: contain;
+  border-radius: 50%;
+  background: #fff;
+  padding: 4px;
+}
+.dz-footer-grid { gap: 34px; }
+.dz-footer-bottom {
+  border-top: 1px solid rgba(255,255,255,.15);
+}
+
+/* Accessibilité et petits écrans */
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible {
+  outline: 3px solid rgba(197,161,90,.75);
+  outline-offset: 3px;
+}
+@media (max-width: 720px) {
+  .dz-container { width: min(100% - 28px, 1160px); }
+  .dz-nav { min-height: 72px; }
+  .dz-logo { width: 46px; height: 46px; }
+  .dz-page-hero { padding: 46px 0 54px; }
+  .dz-letters { grid-template-columns: repeat(2, minmax(0,1fr)); gap: 12px; }
+  .dz-letter { padding: 18px 10px 16px; border-radius: 15px; }
+  .dz-letter .ar { font-size: 3rem; }
+  .commandes { grid-template-columns: 1fr; }
+  #recherche, #effacer { grid-column: auto; }
+}
+@media (max-width: 380px) {
+  .dz-letters { grid-template-columns: 1fr; }
+  .dz-audio { max-width: 100%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    transition-duration: .01ms !important;
+    animation-duration: .01ms !important;
+  }
+}
+</style>
+
+</head>
+<body>
+<a class="dz-skip" href="#contenu">Aller au contenu</a>
+
+<header class="dz-header" id="haut">
+  <div class="dz-container dz-nav">
+    <a class="dz-brand" href="../index.html" aria-label="Daara Mafatikhoul Bishri - Accueil">
+      <img class="dz-logo" src="../images/logo bichri.png" alt="Logo Daara">
+      <span>Daara<br class="dz-br-sm"> Mafatikhoul Bishri</span>
+    </a>
+    <input type="checkbox" id="dz-nav-check" class="dz-nav-check" tabindex="-1" aria-hidden="true">
+    <label class="dz-toggler" for="dz-nav-check" role="button" tabindex="0" aria-label="Ouvrir le menu" aria-controls="menuPrincipal" aria-expanded="false"><span></span><span></span><span></span></label>
+    <nav class="dz-menu" id="menuPrincipal" aria-label="Navigation principale">
+      <ul>
+        <li><a href="../index.html">Accueil</a></li>
+        <li><a href="../Daara.html">Daara Dji</a></li>
+        <li><a href="../mouridisme.html">Mouridisme</a></li>
+        <li><a href="../kaggu.html">Kaggu</a></li>
+        <li class="dz-dd has-active">
+          <button class="dz-dd-btn" type="button" aria-expanded="false" aria-haspopup="true">Enseignements <svg class="dz-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="6 9 12 15 18 9"/></svg></button>
+          <ul class="dz-dd-menu">
+            <li><a href="coran.html">Coran</a></li>
+            <li><a href="khassida.html">Qacidas</a></li>
+            <li><a href="xam_xam.html">Xam-Xam</a></li>
+            <li><a href="idhji.html" aria-current="page">Idji</a></li>
+          </ul>
+        </li>
+        <li><a href="../Daara.html#historique">Historique</a></li>
+        <li><a class="dz-btn dz-btn-gold dz-btn-sm" href="../contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="contenu">
+<section class="dz-page-hero">
+  <div class="dz-container">
+    <nav class="dz-crumbs" aria-label="Fil d'Ariane"><a href="../index.html">Accueil</a><span>/</span><a href="../kaggu.html">Kaggu</a><span>/</span><span>Espace Idhji</span></nav>
+    <h1>Espace Idhji</h1>
+    <p>Apprenons l'alphabet arabe (Al-Huruf Al-Arabiyya).</p>
+  </div>
+</section>
+
+<section class="dz-page-body">
+  <div class="dz-container">
+    <p class="dz-intro">Cliquez sur <strong>Play</strong> sous chaque lettre pour écouter la prononciation.</p>
+    <div class="dz-letters">
+      <div class="dz-letter reveal"><p class="ar" lang="ar" dir="rtl">ا</p><p class="lb">Alif</p><audio controls preload="none" class="dz-audio">
+                              <source src="../audio/alif.mp3" type="audio/mpeg">
+                            </audio></div>
+      <div class="dz-letter reveal"><p class="ar" lang="ar" dir="rtl">ب</p><p class="lb">Ba</p><audio controls preload="none" class="dz-audio">
+                                <source src="../audio/ElevenLabs_2026-10-29T15_18_25_Haytham - Energetic, Warm and Cheerful_pvc_sp100_s50_sb75_v4.mp3" type="audio/mpeg">
+                            </audio></div>
+      <div class="dz-letter reveal"><p class="ar" lang="ar" dir="rtl">ت</p><p class="lb">Ta</p><audio controls preload="none" class="dz-audio">
+                                <source src="../audio/ElevenLabs_2026-10-29T15_19_55_Haytham - Energetic, Warm and Cheerful_pvc_sp100_s50_sb75_v4.mp3" type="audio/mpeg">
+                            </audio></div>
+      <div class="dz-letter reveal"><p class="ar" lang="ar" dir="rtl">ث</p><p class="lb">Tha</p><audio controls preload="none" class="dz-audio">
+                                <source src="../audio/ElevenLabs_2026-10-29T15_22_34_Haytham - Energetic, Warm and Cheerful_pvc_sp100_s50_sb75_v4.mp3" type="audio/mpeg">
+                            </audio></div>
+      <div class="dz-letter reveal"><p class="ar" lang="ar" dir="rtl">ج</p><p class="lb">Jim</p><audio controls preload="none" class="dz-audio">
+                                <source src="../audio/ElevenLabs_2026-10-29T15_24_09_Haytham - Energetic, Warm and Cheerful_pvc_sp100_s50_sb75_v4.mp3" type="audio/mpeg">
+                            </audio></div>
+      <div class="dz-letter reveal"><p class="ar" lang="ar" dir="rtl">ح</p><p class="lb">Ha</p><audio controls preload="none" class="dz-audio">
+                                <source src="../audio/ElevenLabs_2026-10-29T15_27_40_Haytham - Energetic, Warm and Cheerful_pvc_sp100_s50_sb75_v4.mp3" type="audio/mpeg">
+                            </audio></div>
+      <div class="dz-letter reveal"><p class="ar" lang="ar" dir="rtl">خ</p><p class="lb">Kha</p><audio controls preload="none" class="dz-audio">
+                                <source src="../audio/ElevenLabs_2026-10-29T15_29_28_Haytham - Energetic, Warm and Cheerful_pvc_sp100_s50_sb75_v4.mp3" type="audio/mpeg">
+                            </audio></div>
+      <div class="dz-letter reveal"><p class="ar" lang="ar" dir="rtl">د</p><p class="lb">Dal</p><audio controls preload="none" class="dz-audio">
+                                <source src="../audio/ElevenLabs_2026-10-29T15_31_28_Haytham - Energetic, Warm and Cheerful_pvc_sp100_s50_sb75_v4.mp3" type="audio/mpeg">
+                            </audio></div>
+      <div class="dz-letter reveal"><p class="ar" lang="ar" dir="rtl">ذ</p><p class="lb">Dhal</p><audio controls preload="none" class="dz-audio">
+                                <source src="../audio/ElevenLabs_2026-10-29T15_32_09_Haytham - Energetic, Warm and Cheerful_pvc_sp100_s50_sb75_v4.mp3" type="audio/mpeg">
+                            </audio></div>
+      <div class="dz-letter reveal"><p class="ar" lang="ar" dir="rtl">ر</p><p class="lb">Ra</p><audio controls preload="none" class="dz-audio">
+                                <source src="../audio/ElevenLabs_2026-10-29T15_33_20_Haytham - Energetic, Warm and Cheerful_pvc_sp100_s50_sb75_v4.mp3" type="audio/mpeg">
+                            </audio></div>
+      <div class="dz-letter reveal"><p class="ar" lang="ar" dir="rtl">ز</p><p class="lb">Zay</p><audio controls preload="none" class="dz-audio">
+                                <source src="../audio/ElevenLabs_2026-10-29T15_32_09_Haytham - Energetic, Warm and Cheerful_pvc_sp100_s50_sb75_v4.mp3" type="audio/mpeg">
+                            </audio></div>
+      <div class="dz-letter reveal"><p class="ar" lang="ar" dir="rtl">س</p><p class="lb">Sin</p><audio controls preload="none" class="dz-audio">
+                                <source src="../audio/ElevenLabs_2026-10-29T15_40_58_Haytham - Energetic, Warm and Cheerful_pvc_sp100_s50_sb75_v4.mp3" type="audio/mpeg">
+                            </audio></div>
+      <div class="dz-letter reveal"><p class="ar" lang="ar" dir="rtl">ش</p><p class="lb">Shin</p><audio controls preload="none" class="dz-audio">
+                                <source src="../audio/ElevenLabs_2026-10-29T15_41_34_Haytham - Energetic, Warm and Cheerful_pvc_sp100_s50_sb75_v4.mp3" type="audio/mpeg">
+                            </audio></div>
+      <div class="dz-letter reveal"><p class="ar" lang="ar" dir="rtl">ص</p><p class="lb">Sad</p><audio controls preload="none" class="dz-audio">
+                                <source src="../audio/ElevenLabs_2026-10-29T15_42_38_Haytham - Energetic, Warm and Cheerful_pvc_sp100_s50_sb75_v4.mp3" type="audio/mpeg">
+                            </audio></div>
+      <div class="dz-letter reveal"><p class="ar" lang="ar" dir="rtl">ض</p><p class="lb">Dad</p><audio controls preload="none" class="dz-audio">
+                                <source src="../audio/ElevenLabs_2026-10-29T15_43_35_Haytham - Energetic, Warm and Cheerful_pvc_sp100_s50_sb75_v4.mp3" type="audio/mpeg">
+                            </audio></div>
+      <div class="dz-letter reveal"><p class="ar" lang="ar" dir="rtl">ط</p><p class="lb">Ta</p><audio controls preload="none" class="dz-audio">
+                                <source src="../audio/ElevenLabs_2026-10-30T01_41_24_Haytham - Energetic, Warm and Cheerful_pvc_sp100_s50_sb75_v4.mp3" type="audio/mpeg">
+                            </audio></div>
+      <div class="dz-letter reveal"><p class="ar" lang="ar" dir="rtl">ظ</p><p class="lb">Za</p><audio controls preload="none" class="dz-audio">
+                                <source src="../audio/ElevenLabs_2026-10-30T01_44_38_Haytham - Energetic, Warm and Cheerful_pvc_sp100_s50_sb75_v4.mp3" type="audio/mpeg">
+                            </audio></div>
+      <div class="dz-letter reveal"><p class="ar" lang="ar" dir="rtl">ع</p><p class="lb">Ayn</p><audio controls preload="none" class="dz-audio">
+                                <source src="../audio/ElevenLabs_2026-10-30T01_48_04_Haytham - Energetic, Warm and Cheerful_pvc_sp100_s50_sb75_v4.mp3" type="audio/mpeg">
+                            </audio></div>
+      <div class="dz-letter reveal"><p class="ar" lang="ar" dir="rtl">غ</p><p class="lb">Ghayn</p><audio controls preload="none" class="dz-audio">
+                                <source src="../audio/ElevenLabs_2026-10-30T01_52_06_Haytham - Energetic, Warm and Cheerful_pvc_sp100_s50_sb75_v4.mp3" type="audio/mpeg">
+                            </audio></div>
+      <div class="dz-letter reveal"><p class="ar" lang="ar" dir="rtl">ف</p><p class="lb">Fa</p><audio controls preload="none" class="dz-audio">
+                                <source src="../audio/ElevenLabs_2026-10-30T01_53_37_Haytham - Energetic, Warm and Cheerful_pvc_sp100_s50_sb75_v4.mp3" type="audio/mpeg">
+                            </audio></div>
+      <div class="dz-letter reveal"><p class="ar" lang="ar" dir="rtl">ق</p><p class="lb">Qaf</p><audio controls preload="none" class="dz-audio">
+                                <source src="../audio/ElevenLabs_2026-10-30T01_54_56_Haytham - Energetic, Warm and Cheerful_pvc_sp100_s50_sb75_v4.mp3" type="audio/mpeg">
+                            </audio></div>
+      <div class="dz-letter reveal"><p class="ar" lang="ar" dir="rtl">ك</p><p class="lb">Kaf</p><audio controls preload="none" class="dz-audio">
+                                <source src="../audio/ElevenLabs_2026-10-30T01_56_42_Haytham - Energetic, Warm and Cheerful_pvc_sp100_s50_sb75_v4.mp3" type="audio/mpeg">
+                            </audio></div>
+      <div class="dz-letter reveal"><p class="ar" lang="ar" dir="rtl">ل</p><p class="lb">Lam</p><audio controls preload="none" class="dz-audio">
+                                <source src="../audio/ElevenLabs_2026-10-30T02_01_58_Haytham - Energetic, Warm and Cheerful_pvc_sp100_s50_sb75_v4.mp3" type="audio/mpeg">
+                            </audio></div>
+      <div class="dz-letter reveal"><p class="ar" lang="ar" dir="rtl">م</p><p class="lb">Mim</p><audio controls preload="none" class="dz-audio">
+                                <source src="../audio/ElevenLabs_2026-10-30T02_03_35_Haytham - Energetic, Warm and Cheerful_pvc_sp100_s50_sb75_v4.mp3" type="audio/mpeg">
+                            </audio></div>
+      <div class="dz-letter reveal"><p class="ar" lang="ar" dir="rtl">ن</p><p class="lb">Nun</p><audio controls preload="none" class="dz-audio">
+                                <source src="../audio/ElevenLabs_2026-10-30T02_04_31_Haytham - Energetic, Warm and Cheerful_pvc_sp100_s50_sb75_v4.mp3" type="audio/mpeg">
+                            </audio></div>
+      <div class="dz-letter reveal"><p class="ar" lang="ar" dir="rtl">ه</p><p class="lb">Ha</p><audio controls preload="none" class="dz-audio">
+                                <source src="../audio/ElevenLabs_2026-10-30T02_07_05_Haytham - Energetic, Warm and Cheerful_pvc_sp100_s50_sb75_v4.mp3" type="audio/mpeg">
+                            </audio></div>
+      <div class="dz-letter reveal"><p class="ar" lang="ar" dir="rtl">و</p><p class="lb">Waw</p><audio controls preload="none" class="dz-audio">
+                                <source src="../audio/ElevenLabs_2026-10-30T02_09_58_Haytham - Energetic, Warm and Cheerful_pvc_sp100_s50_sb75_v4.mp3" type="audio/mpeg">
+                            </audio></div>
+      <div class="dz-letter reveal"><p class="ar" lang="ar" dir="rtl">ي</p><p class="lb">Ya</p><audio controls preload="none" class="dz-audio">
+                                <source src="../audio/ElevenLabs_2026-10-30T02_10_57_Haytham - Energetic, Warm and Cheerful_pvc_sp100_s50_sb75_v4.mp3" type="audio/mpeg">
+                            </audio></div>
+    </div>
+    <div class="dz-next"><a class="dz-btn dz-btn-green" href="fatha.html">Commencer les voyelles (Fatha) →</a></div>
+  </div>
+</section>
+</main>
+
+<footer class="dz-footer">
+  <div class="dz-container">
+    <div class="dz-footer-grid">
+      <div>
+        <div class="dz-footer-brand">
+          <img src="../images/logo bichri.png" alt="Logo Daara">
+          <div><strong>Daara Mafatikhoul Bishri</strong><small>Thiès Keur Massamba Gueye</small></div>
+        </div>
+        <p>Un espace dédié à l'enseignement du Coran, des xassidas et du xam-xam, dans le respect de l'héritage de Cheikh Ahmadou Bamba.</p>
+        <div class="dz-social">
+          <a href="#" aria-label="Facebook"><svg class="dz-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg></a>
+          <a href="#" aria-label="Instagram"><svg class="dz-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.3"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg></a>
+          <a href="#" aria-label="YouTube"><svg class="dz-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2C2 8.8 2 12 2 12s0 3.2.4 4.8a2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8C22 15.2 22 12 22 12s0-3.2-.4-4.8zM10 15V9l5.2 3z"/></svg></a>
+          <a href="https://chat.whatsapp.com/Ciyt9w0d8VU6rPv0lzRmOp" target="_blank" rel="noopener" aria-label="WhatsApp"><svg class="dz-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/><path d="M9 8.6c0 3.6 2.8 6.4 6.4 6.4l1-1.5-2-1-.8.8c-.9-.4-1.700-1.200-2.100-2.100l.8-.8-1-2z" fill="currentColor" stroke="none"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <ul class="dz-footer-links">
+          <li><a href="../index.html">Accueil</a></li>
+          <li><a href="../Daara.html">Daara Dji</a></li>
+          <li><a href="../mouridisme.html">Mouridisme</a></li>
+          <li><a href="../kaggu.html">Kaggu</a></li>
+          <li><a href="../Daara.html#historique">Historique</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Enseignements</h4>
+        <ul class="dz-footer-links">
+          <li><a href="coran.html">Le Saint Coran</a></li>
+          <li><a href="khassida.html">Xassidas (Qacidas)</a></li>
+          <li><a href="idhji.html">Espace Idji</a></li>
+          <li><a href="xam_xam.html">Xam-Xam</a></li>
+          <li><a href="signes.html">Les signes</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul class="dz-footer-contact">
+          <li><svg class="dz-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><span>Thiès, Sénégal</span></li>
+          <li><svg class="dz-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg><a href="tel:+221764975644" style="color:inherit;text-decoration:none">+221 76 497 56 44</a></li>
+          <li><svg class="dz-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg><a href="mailto:contact@daara-bishri.sn" style="color:inherit;text-decoration:none">contact@daara-bishri.sn</a></li>
+        </ul>
+        <a class="dz-btn dz-btn-gold dz-btn-sm" href="../contact.html">Nous contacter</a>
+      </div>
+    </div>
+    <div class="dz-footer-bottom">
+      <p>© 2025 <span style="color:var(--gold2);font-weight:800">Daara Mafatikhoul Bishri</span> — Tous droits réservés.</p>
+      <div><a href="#">Mentions légales</a><a href="#">Confidentialité</a></div>
+    </div>
+  </div>
+</footer>
+
+<script src="site.js?v=3"></script>
+<script src="chatbot (3).js"></script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+node_modules/
+compres.js
+package.json
+package-lock.json
+images_compressees/
+
+# Doublons et fichiers non utilisés par le site
+chatbot (2).js
+chat_boot.png
+style.css
+css/
+pages/LISEZ-MOI.txt
+pages/mnt_user-data_outputs_pages_site.css
+pages/mnt_user-data_outputs_pages_site.js
