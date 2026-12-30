@@ -34,6 +34,13 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="site.css?v=4">
+<style>
+.dz-video-box{position:relative;aspect-ratio:16/9;width:100%;overflow:hidden;border-radius:12px;background:#0d4935;margin:.85rem 0 .45rem}
+.dz-video-box iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.dz-video-src{display:block;font-size:.86rem;color:var(--muted);margin:0 0 .9rem}
+.dz-video-src a{color:var(--green2);font-weight:700;text-decoration:none}
+.dz-video-src a:hover{text-decoration:underline}
+</style>
 <script>document.documentElement.classList.add('js');setTimeout(function(){if(!window.dzReady)document.documentElement.classList.remove('js')},3500);</script>
 <script type="application/ld+json">
 {
@@ -182,48 +189,42 @@
 
 <section class="dz-page-body dz-cards2">
   <div class="dz-container">
-    <p class="dz-intro">Le <strong>xam-xam</strong> désigne l'ensemble des savoirs transmis au Daara. Écoutez les explications audio et téléchargez les livres pour approfondir vos connaissances.</p>
+    <p class="dz-intro">Le <strong>xam-xam</strong> désigne l'ensemble des savoirs transmis au Daara. Écoutez les explications et récitations puis téléchargez les livres (PDF) pour approfondir vos connaissances.</p>
     <h2 class="dz-sr">Ouvrages et cours de Xam-Xam</h2>
     <div class="dz-grid dz-grid-3 dz-stagger">
       <article class="dz-m2 dz-module reveal">
         <div class="dz-m2-head"><span class="dz-m2-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><h3>Tazawwudus Sikhar</h3></div>
         <p>"Le Viatique des adolescents". Un poème pédagogique fondamental pour apprendre les bases de la purification et de la prière.</p>
-        <div class="dz-audio-box"><audio controls preload="none" class="dz-audio">
-                                    <source src="../audio/tazawwudu-sikhar.mp3" type="audio/mpeg">
-                                    Votre navigateur ne supporte pas l'audio.
-                                </audio></div>
+        <div class="dz-video-box"><iframe src="https://www.youtube-nocookie.com/embed/A725o0aRoR4" title="Tazawwudus Sikhar intégralement en wolof — Serigne Omar Ba" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+        <p class="dz-video-src">Source : <a href="https://www.youtube.com/watch?v=A725o0aRoR4" target="_blank" rel="noopener noreferrer">Al Khadimiyyah TV (YouTube)</a></p>
         <a class="dz-btn dz-btn-green dz-btn-block" href="../pdf/Tazawudu ss sikhar.pdf" target="_blank" rel="noopener noreferrer"><svg class="dz-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg> Lire le livre (PDF)</a>
       </article>
       <article class="dz-m2 dz-module reveal">
         <div class="dz-m2-head"><span class="dz-m2-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12l4 6-10 12L2 9z"/><path d="M11 3 8 9l4 12 4-12-3-6"/><path d="M2 9h20"/></svg></span><h3>Jawharun-Nafiss</h3></div>
         <p>"La Perle Précieuse". Un texte classique incontournable sur la croyance islamique (Aqida) et l'unicité de Dieu (Tawhid).</p>
-        <div class="dz-audio-box"><audio controls preload="none" class="dz-audio">
-                                    <source src="../audio/jawharun-nafiiss.mp3" type="audio/mpeg">
-                                </audio></div>
+        <div class="dz-video-box"><iframe src="https://www.youtube-nocookie.com/embed/w-fub9ZxRfE" title="Jawharun-Nafiss Leçon 01 — Pr S. Cheikh Ahmadou Bousso" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+        <p class="dz-video-src">Source : <a href="https://www.youtube.com/watch?v=w-fub9ZxRfE" target="_blank" rel="noopener noreferrer">Al Khadimiyyah TV (YouTube)</a></p>
         <a class="dz-btn dz-btn-green dz-btn-block" href="../pdf/JAWHARUN-NAFIISS-ar.pdf" target="_blank" rel="noopener noreferrer"><svg class="dz-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg> Lire le livre (PDF)</a>
       </article>
       <article class="dz-m2 dz-module reveal">
         <div class="dz-m2-head"><span class="dz-m2-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18"/><path d="M5 21v-7h14v7"/><path d="M7 14c0-3.5 2.2-5 5-8 2.8 3 5 4.5 5 8"/><path d="M12 6V3"/></svg></span><h3>Nahju Khadaail</h3></div>
         <p>Un traité approfondi sur l'étiquette du Talibé, la science, la sagesse et la bonne conduite (Akhlaq).</p>
-        <div class="dz-audio-box"><audio controls preload="none" class="dz-audio">
-                                    <source src="../audio/nahju-khadaail.mp3" type="audio/mpeg">
-                                </audio></div>
+        <div class="dz-video-box"><iframe src="https://www.youtube-nocookie.com/embed/vXU9Hmh0OvA" title="Nahju Qadhâ il hâj Leçon 1 — Pr S. Cheikh Ahmadou Bousso" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+        <p class="dz-video-src">Source : <a href="https://www.youtube.com/watch?v=vXU9Hmh0OvA" target="_blank" rel="noopener noreferrer">Al Khadimiyyah TV (YouTube)</a></p>
         <a class="dz-btn dz-btn-green dz-btn-block" href="../pdf/NAHJU-KHADAAIL-HAAJI-ar.pdf" target="_blank" rel="noopener noreferrer"><svg class="dz-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg> Lire le livre (PDF)</a>
       </article>
       <article class="dz-m2 dz-module reveal">
         <div class="dz-m2-head"><span class="dz-m2-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg></span><h3>Inna Abna Habdillahi</h3></div>
         <p>Un poème religieux profond sur la foi, la dévotion et l'attachement au Prophète (PSL) et aux saints.</p>
-        <div class="dz-audio-box"><audio controls preload="none" class="dz-audio">
-                                    <source src="../audio/innabna-habdillahi.mp3" type="audio/mpeg">
-                                </audio></div>
+        <div class="dz-video-box"><iframe src="https://www.youtube-nocookie.com/embed/z7LKZUWkEks" title="Innabna Habdillahi — Media Mouride" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+        <p class="dz-video-src">Source : <a href="https://www.youtube.com/watch?v=z7LKZUWkEks" target="_blank" rel="noopener noreferrer">Media Mouride (YouTube)</a></p>
         <a class="dz-btn dz-btn-green dz-btn-block" href="../pdf/InnabnaHabdillahi.pdf" target="_blank" rel="noopener noreferrer"><svg class="dz-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg> Lire le livre (PDF)</a>
       </article>
       <article class="dz-m2 dz-module reveal">
         <div class="dz-m2-head"><span class="dz-m2-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></span><h3>Jawaabu Sokhna Penda</h3></div>
         <p>Une réponse savante et un texte de référence lié aux enseignements et à la jurisprudence.</p>
-        <div class="dz-audio-box"><audio controls preload="none" class="dz-audio">
-                                    <source src="../audio/jawaabu-sokhna-penda.mp3" type="audio/mpeg">
-                                </audio></div>
+        <div class="dz-video-box"><iframe src="https://www.youtube-nocookie.com/embed/iu6MMDZHCq0" title="Réponses de Cheikh Ahmadou Bamba à Sokhna Penda Diop" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+        <p class="dz-video-src">Source : <a href="https://www.youtube.com/watch?v=iu6MMDZHCq0" target="_blank" rel="noopener noreferrer">Al Khadimiyyah TV (YouTube)</a></p>
         <a class="dz-btn dz-btn-green dz-btn-block" href="../pdf/Jawaabu_Sokhna_Penda_DIOP.pdf" target="_blank" rel="noopener noreferrer"><svg class="dz-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg> Lire le livre (PDF)</a>
       </article>
     </div>
