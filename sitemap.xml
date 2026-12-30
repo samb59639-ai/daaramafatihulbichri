@@ -1,55 +1,105 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://daaramafatihulbichri.com/</loc>
+    <lastmod>2026-12-30</lastmod>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://daaramafatihulbichri.com/images/og-daara-mafatikhoul-bishri.jpg</image:loc>
+      <image:title>Daara Mafatikhoul Bishri — Thiès, Sénégal</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://daaramafatihulbichri.com/images/logo%20bichri.png</image:loc>
+      <image:title>Logo du Daara Mafatikhoul Bishri</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://daaramafatihulbichri.com/images/Dar1.jpg</image:loc>
+      <image:title>Daara Mafatikhoul Bishri à Thiès</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://daaramafatihulbichri.com/Daara.html</loc>
+    <lastmod>2026-12-30</lastmod>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://daaramafatihulbichri.com/images/DAR.jpg</image:loc>
+      <image:title>Daara Dji — Daara Mafatikhoul Bishri</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://daaramafatihulbichri.com/mouridisme.html</loc>
+    <lastmod>2026-12-30</lastmod>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://daaramafatihulbichri.com/images/serigne%20touba.jpeg</image:loc>
+      <image:title>Cheikh Ahmadou Bamba (Serigne Touba)</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://daaramafatihulbichri.com/images/Ibrahima%20Fall.jpeg</image:loc>
+      <image:title>Mame Cheikh Ibrahima Fall (Lamp Fall)</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://daaramafatihulbichri.com/kaggu.html</loc>
+    <lastmod>2026-12-30</lastmod>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://daaramafatihulbichri.com/images/kaggu.jpeg</image:loc>
+      <image:title>Kaggu — Bibliothèque et Enseignements</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://daaramafatihulbichri.com/images/coran.jpg</image:loc>
+      <image:title>Le Saint Coran</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://daaramafatihulbichri.com/images/xassida.jpeg</image:loc>
+      <image:title>Les Xassidas de Cheikh Ahmadou Bamba</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://daaramafatihulbichri.com/contact.html</loc>
+    <lastmod>2026-12-30</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://daaramafatihulbichri.com/pages/coran.html</loc>
+    <lastmod>2026-12-30</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://daaramafatihulbichri.com/pages/khassida.html</loc>
+    <lastmod>2026-12-30</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://daaramafatihulbichri.com/pages/xam_xam.html</loc>
+    <lastmod>2026-12-30</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://daaramafatihulbichri.com/pages/idhji.html</loc>
+    <lastmod>2026-12-30</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://daaramafatihulbichri.com/pages/fatha.html</loc>
+    <lastmod>2026-12-30</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://daaramafatihulbichri.com/pages/kasra.html</loc>
+    <lastmod>2026-12-30</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://daaramafatihulbichri.com/pages/damma.html</loc>
+    <lastmod>2026-12-30</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://daaramafatihulbichri.com/pages/signes.html</loc>
+    <lastmod>2026-12-30</lastmod>
     <priority>0.7</priority>
   </url>
 </urlset>

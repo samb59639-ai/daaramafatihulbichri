@@ -1,0 +1,27 @@
+{
+  "name": "Daara Mafatikhoul Bishri",
+  "short_name": "Mafatikhoul Bishri",
+  "description": "Site officiel du Daara Mafatikhoul Bishri à Thiès, Sénégal : Coran, xassidas de Cheikh Ahmadou Bamba, xam-xam et alphabet arabe.",
+  "lang": "fr",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0d4935",
+  "theme_color": "#0d4935",
+  "icons": [
+    {
+      "src": "/images/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/images/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/images/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
